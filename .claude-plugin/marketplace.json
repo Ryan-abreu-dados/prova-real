@@ -1,0 +1,14 @@
+{
+  "name": "prova-real",
+  "description": "Validador de ideias de startup para Claude Code",
+  "owner": {
+    "name": "Ryan-abreu-dados"
+  },
+  "plugins": [
+    {
+      "name": "prova-real",
+      "source": "./",
+      "description": "Tenta derrubar sua ideia de startup antes que você gaste meses construindo."
+    }
+  ]
+}
