@@ -21,6 +21,8 @@ Novo na área? O [conceitos.md](conceitos.md) explica, em linguagem simples, a j
 
 *Exemplo ilustrativo de uma sessão do `validar` — a animação roda sozinha aqui no GitHub.*
 
+▶ **[Vídeo de apresentação (35s)](prova-real-demo.mp4)** — o que é e como funciona, em menos de um minuto.
+
 ## Como funciona o `validar`
 
 1. Você conta a ideia.
