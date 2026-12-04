@@ -98,7 +98,14 @@ Os casos ficam em [`evals/`](evals/): cada pasta tem um `prompt.md` (o que é en
 
 ## Contribuir
 
-Ele foi bonzinho demais com uma ideia ruim? Abra uma issue contando o caso.
+Contribuições são bem-vindas! Algumas formas de ajudar:
+
+- **Ele foi bonzinho demais** com uma ideia ruim? Abra uma issue contando o caso — é o melhor jeito de deixar as perguntas mais afiadas.
+- **Melhore as perguntas ou o veredito** nas skills (`skills/validar/` e `skills/plano/`).
+- **Adicione conceitos ou fontes** em `conceitos.md` e `referencias.md`.
+- **Traduza** para outro idioma.
+
+É só abrir uma issue ou mandar um pull request. Nenhuma configuração especial — os arquivos são markdown.
 
 ## Licença
 
